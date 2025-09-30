@@ -43,12 +43,12 @@
         <vendor_prefix/>
         <version>1.2.0</version>
     </sys_app>
+    <sys_translated_text action="delete_multiple" query="documentkey=7d3242ef87348250124b7777dabb35dc"/>
     <sys_attachment action="INSERT_OR_UPDATE">
         <average_image_color/>
         <chunk_size_bytes>700000</chunk_size_bytes>
         <compressed>true</compressed>
         <content_type>image/png</content_type>
-        <encryption_context/>
         <file_name>ProntoFormLogo.png</file_name>
         <hash>7c9fa1624740d6861cee2a4812ebd7be808123df935f7e522d7d450129b77ae7</hash>
         <image_height>56</image_height>
@@ -58,6 +58,8 @@
         <state>available</state>
         <sys_created_by>c_01206adm</sys_created_by>
         <sys_created_on>2024-03-13 17:42:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>923206af87348250124b7777dabb3510</sys_id>
         <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>c_01206adm</sys_updated_by>
