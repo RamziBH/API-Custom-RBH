@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="INSERT_OR_UPDATE">
+        <name>ProntoForm Connecion</name>
+        <password>﷞﷟﷒6d968ce3875601107f7d20e5cebb35ac﷬﷔1﷬﷭R1xsNqJ9NVAeR9hDrO_stQ==ztfdKhwWKKI9EaVgj3ei95LzdvvfAo7rF7_ef-hKMxFJNkF3Icpl7hYsoXs4mzyGvrNR_hVPzn_MnMZ9yyt0yuGrT7__yIDs8k2QH9b0BjU=﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-19 20:46:23</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c1b56d29870102507f7d20e5cebb3507</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ProntoForm Connecion</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_c1b56d29870102507f7d20e5cebb3507</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-19 20:46:23</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <username>PFK-4ec1cc3f-ee25-4bab-b132-95c263478b6e</username>
+    </sys_auth_profile_basic>
+</record_update>

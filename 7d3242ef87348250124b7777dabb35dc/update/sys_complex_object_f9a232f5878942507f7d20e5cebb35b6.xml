@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_complex_object">
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD39a232f52089425001ff7ae3d3cd0bb6</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>7d3242ef87348250124b7777dabb35dc</scope_name>
+        <serialized_content>{"FlowDesigner:FD39a232f52089425001ff7ae3d3cd0bb6":{"$COCollectionField":[{"pageData_object":{"firstName":"String","firstName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"firstName\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"ea0e197c-fbb4-46d3-b0e0-616521433bca\"}"},"identifier":"String","identifier.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"identifier\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"f5cfeb83-8d8d-4595-921e-03438ce44750\"}"},"lastName":"String","lastName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"lastName\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"d053ee68-5d9e-46f9-8648-604341ac1ee5\"}"},"email":"String","email.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"email\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"8480c59d-a241-4d4d-8565-01e3a02b6d97\"}"},"username":"String","username.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"username\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"076b2c9b-4390-4519-9a77-63b5c40f3d1e\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"8f4673d4-7abb-411a-8234-a112b714c11b\",\"default_value\":\"\",\"label\":\"Collection\",\"mandatory\":\"false\",\"child_name\":\"pageData_object\",\"uiUniqueId\":\"a4a3b6de-3eaf-4b9c-94ef-866d24142dfa\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD39a232f52089425001ff7ae3d3cd0bb6\",\"child_label\":\"pageData_object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"0f27358e-082f-4ab6-90ce-bb79d47a0b5c\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"4\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"60b37f61-3386-469e-85b5-7c9a58ea580c\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD39a232f52089425001ff7ae3d3cd0bb6.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"8f4673d4-7abb-411a-8234-a112b714c11b\",\"default_value\":\"\",\"label\":\"Collection\",\"mandatory\":\"false\",\"child_name\":\"pageData_object\",\"uiUniqueId\":\"a4a3b6de-3eaf-4b9c-94ef-866d24142dfa\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD39a232f52089425001ff7ae3d3cd0bb6\",\"child_label\":\"pageData_object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"0f27358e-082f-4ab6-90ce-bb79d47a0b5c\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"4\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"60b37f61-3386-469e-85b5-7c9a58ea580c\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:00:22</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>f9a232f5878942507f7d20e5cebb35b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FD39a232f52089425001ff7ae3d3cd0bb6</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_complex_object_f9a232f5878942507f7d20e5cebb35b6</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:00:22</sys_updated_on>
+        <type>complex_object_collection</type>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_complex_object>
+</record_update>

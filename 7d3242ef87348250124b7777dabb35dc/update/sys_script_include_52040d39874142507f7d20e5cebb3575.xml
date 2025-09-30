@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_gamlp_prontoform.ProntoForms</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ProntoForms</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ProntoForms = Class.create();
+
+ProntoForms.prototype = {
+
+	deleteUsersByID: function( userID ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users DELETE by ID" );
+			restMessage.setStringParameterNoEscape( "userID", userID );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+
+			gs.eventQueue( "x_gamlp_prontoform.users.deleted" );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+	getUsersAll: function( filter ) {
+		var result;
+		var page = 0;
+
+		do {
+			var temp = this._getUsersAll( filter, page );
+			if ( typeof result !== "undefined" && result.httpStatus == 200 )
+				temp.responseBody.pageData = temp.responseBody.pageData.concat( result.responseBody.pageData );
+			result = temp;
+		} while ( result.responseBody.totalNumberOfPages > ++page && result.httpStatus == 200 );
+
+		return result;
+	},
+
+	getUsersByID: function( userID ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users GET by ID" );
+			restMessage.setStringParameterNoEscape( "userID", userID );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+			if ( result.httpStatus == 200 )
+				result.responseBody = JSON.parse( response.getBody() );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+	getUsersByUsername: function( userName ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users GET by UserName" );
+			restMessage.setStringParameterNoEscape( "userName", userName );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+			if ( result.httpStatus == 200 )
+				result.responseBody = JSON.parse( response.getBody() );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+	// userPayload template: https://live.prontoforms.com/api-docs#tag/Users/paths/~1users/post
+	postUsers: function( userPayload ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users POST" );
+			restMessage.setRequestBody( JSON.stringify( userPayload ) );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+			if ( result.httpStatus == 200 )
+				result.responseBody = JSON.parse( response.getBody() );
+
+			gs.eventQueue( "x_gamlp_prontoform.users.created" );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+	postUsersChangePasswordByID: function( userID, password ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users Change Password by ID" );
+			restMessage.setStringParameterNoEscape( "userID", userID );
+			restMessage.setStringParameterNoEscape( "newPassword", password );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+
+			gs.eventQueue( "x_gamlp_prontoform.users.updated" );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+	postUsersExpirePasswordByID: function( userID ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users Expire Password by ID" );
+			restMessage.setStringParameterNoEscape( "userID", userID );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+
+			gs.eventQueue( "x_gamlp_prontoform.users.updated" );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+	// userPayload template: https://live.prontoforms.com/api-docs#tag/Users/paths/~1users~1%7BuserId%7D/put
+	putUsersByID: function( userID, userPayload ) {
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users PUT by ID" );
+			restMessage.setStringParameterNoEscape( "userID", userID );
+			restMessage.setRequestBody( JSON.stringify( userPayload ) );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+
+			gs.eventQueue( "x_gamlp_prontoform.users.updated" );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+
+	_getUsersAll: function( filter, page ) {
+		page = ( typeof page === "undefined" ? 0 : page );
+		var result = {};
+
+		try { 
+			var restMessage = new sn_ws.RESTMessageV2( "x_gamlp_prontoform.ProntoForms", "Users GET all" );
+			restMessage.setStringParameterNoEscape( "query_page", page );
+
+			if ( typeof filter !== "undefined" )
+				restMessage.setStringParameterNoEscape( "query_filter", filter );
+
+			var response = restMessage.execute();
+			result.httpStatus = response.getStatusCode();
+			if ( result.httpStatus == 200 )
+				result.responseBody = JSON.parse( response.getBody() );
+		} catch( err ) {
+			result.message = err.message;
+		}
+
+		return result;
+	},
+
+    type: 'ProntoForms'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 13:44:55</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>52040d39874142507f7d20e5cebb3575</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>ProntoForms</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_script_include_52040d39874142507f7d20e5cebb3575</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:18:15</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_script_include>
+</record_update>

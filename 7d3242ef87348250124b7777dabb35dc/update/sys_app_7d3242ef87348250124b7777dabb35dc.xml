@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
+    <sys_app action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <can_edit_in_studio>true</can_edit_in_studio>
+        <enforce_license>log</enforce_license>
+        <guided_setup_guid/>
+        <hide_on_ui>false</hide_on_ui>
+        <ide_created>DS</ide_created>
+        <installed_as_dependency>false</installed_as_dependency>
+        <js_level>es_latest</js_level>
+        <licensable>true</licensable>
+        <license/>
+        <license_category>none</license_category>
+        <license_definition/>
+        <license_model>none</license_model>
+        <logo>923206af87348250124b7777dabb3510</logo>
+        <menu/>
+        <name>ProntoForms - Énergir</name>
+        <package_json/>
+        <private>false</private>
+        <restrict_table_access>false</restrict_table_access>
+        <runtime_access_tracking>permissive</runtime_access_tracking>
+        <scope>x_gamlp_prontoform</scope>
+        <scoped_administration>false</scoped_administration>
+        <short_description>API vers Pronto Form</short_description>
+        <source>x_gamlp_prontoform</source>
+        <store_correlation_id>REPOAPP0001235291</store_correlation_id>
+        <store_url/>
+        <subscription_entitlement/>
+        <sys_class_name>sys_app</sys_class_name>
+        <sys_code/>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-13 17:42:26</sys_created_on>
+        <sys_id>7d3242ef87348250124b7777dabb35dc</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:34:08</sys_updated_on>
+        <template/>
+        <trackable>true</trackable>
+        <uninstall_blocked>false</uninstall_blocked>
+        <user_role/>
+        <vendor/>
+        <vendor_prefix/>
+        <version>1.2.0</version>
+    </sys_app>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <encryption_context/>
+        <file_name>ProntoFormLogo.png</file_name>
+        <hash>7c9fa1624740d6861cee2a4812ebd7be808123df935f7e522d7d450129b77ae7</hash>
+        <image_height>56</image_height>
+        <image_width>56</image_width>
+        <size_bytes>804</size_bytes>
+        <size_compressed>827</size_compressed>
+        <state>available</state>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-13 17:42:28</sys_created_on>
+        <sys_id>923206af87348250124b7777dabb3510</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-13 17:42:28</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>7d3242ef87348250124b7777dabb35dc</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAAAA==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="ProntoFormLogo.png" sys_id="923206af87348250124b7777dabb3510">923206af87348250124b7777dabb3510</sys_attachment>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-13 17:42:28</sys_created_on>
+        <sys_id>d23206af87348250124b7777dabb3510</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>ASQD2/yJUE5HDQoaCgAAAA1JSERSAAAAOAAAADgIAwAAAJ9YyywAAACQUExURQAkRdTyAwAASNb0AAAjRd38ANn3AAAiRQAbRgAaRgAPR7/cFAAKRwAIRwAfRa3HH8flDwAURgAXRoujKwAdRgADR5+4JVJmO5ewJ9DtCWZ7NhApRCY6QkJWPgARRjhNP2B1OFhrOnKHM3aNMRwxQ32UMFtvOYObLqfBIUlcPCM3Q05hPLjTGjVIQS9CQWyBNVubdYAAAAJPSURBVEiJ7ZXrkqIwEIU7lw4Q7jcBFbyM48y4q77/220CAZ0tEKdqfnqssgrxg87pkzTASy/9orgtaauG/wQL/LxIQzeK3DDlHJ5lLbouCQqmhfsYMulZz3BOXCqKtMI9BWddlbEzz3l1JYgRvlGwDxUTVe3Ncf4S2cC9U8hWlbpmuIwfc/YRycB9KI5H7XMYrh6vk8dhXyimFIIsai+Z2DxepaMsDfHGJa7h6gbsZpqLlzm36KcmsVRc03NfEmRR5lNccMIF5VyTiuOW13N/JDS1wFMwAfqlwE9NLvQDrPyv4QoJcS2YKP0JY3LCiCIt7m88VbLhcOdBvGFM3czHw2cXenEipAGoDzX24tGH5Mx0U7CwR0GZtn8VoUMlTQwntnnPEZHKUZCGXWYEWaQLYjjVlORCuhsspOOga8LGhOhTLg5BcKn6390JMBpS2otVlBuT9FU0B7LhCSyx4j3OgaZUhpHLzFtw2wC94kypnTnC3VCapGhqXdlAzVabMqdrh3D1drfomyGjgwN025JT7WgDIKIsAEktGMjq5IC/0zZPBUBHTkRWBvTDBfW978l1Al6hDq+pyKmQY7RSxDuKSC/NmMLIJQH5JSZDDsGaHOyuxu8kO8cga1xPbSvIrKHC3k5DbhpIDuMr7JZ517TqZqc+OyQ8PK2SISbaFAfyY09OODqA19vx2JL+riPxmjwEh5QMdupG6AN5PDR3uh8BPfnMCPg+dBg5qxYWi+SJofN9zAlRZ+A8N+ZAD1Z/GKwzbv4v7phRLrMfcS+9NKd/790jblRWLKwAAAAASUVORK5CYIINBfoiJAMAAA==</data>
+        <length>1092</length>
+        <position>1</position>
+        <sys_attachment display_value="ProntoFormLogo.png" sys_id="923206af87348250124b7777dabb3510">923206af87348250124b7777dabb3510</sys_attachment>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-13 17:42:28</sys_created_on>
+        <sys_id>563206af87348250124b7777dabb3510</sys_id>
+    </sys_attachment_doc>
+</record_update>

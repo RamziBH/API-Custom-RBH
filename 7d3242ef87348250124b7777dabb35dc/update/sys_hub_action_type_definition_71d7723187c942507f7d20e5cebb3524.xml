@@ -1,0 +1,2859 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category display_value="Identité">c03cc26387b48250124b7777dabb355e</category>
+        <copied_from>0b64f2b9878942507f7d20e5cebb351a</copied_from>
+        <copied_from_name>Détruire identité</copied_from_name>
+        <description/>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>crer_identit</internal_name>
+        <label_cache>[{"name":"{{action.user_id}}","label":"action➛User ID","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.variable}}","label":"action➛variable","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.variable1}}","label":"action➛variable1","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.user_name}}","label":"action➛User Name","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.email}}","label":"action➛Email","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action._}}","label":"action➛","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.courriel}}","label":"action➛Courriel","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.propri_t_s}}","label":"action➛Propriétés","type":"action","ref":"","reference_display":"","base_type":"array.object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.Propri_t_}}","label":"action➛Propriétés➛Propriété","type":"action","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes}}","label":"action➛Propriétés","type":"action","ref":"","reference_display":"","base_type":"array.object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.Propriete}}","label":"action➛Propriétés➛Propriété","type":"action","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.Propri_t_}}","label":"action➛Propriétés➛Propriété➛Propriété","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.Propriete}}","label":"action➛Propriétés➛Propriété➛Propriété","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.Valeur}}","label":"action➛Propriétés➛Propriété➛Valeur","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.valeur}}","label":"action➛Propriétés➛Propriété➛Valeur","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.propriete}}","label":"action➛Propriétés➛Propriété➛Propriété","type":"action","ref":"","reference_display":"","base_type":"choice","parent_table_name":"","column_name":"","choices":[{"label":"Role","value":"role","order":1.0},{"label":"First name","value":"firstName","order":2.0},{"label":"Last Name","value":"lastName","order":3.0}],"attributes":{}},{"name":"{{action.proprietes.propriete}}","label":"action➛Propriétés➛Propriété","type":"action","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[c3e35f27-9d3d-48e8-9efd-5a3875cbde3f].payload}}","label":"step➛Parse payload➛Payload","type":"step","ref":"","reference_display":"","base_type":"json","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}}]</label_cache>
+        <master_snapshot>595d0e8e874982507f7d20e5cebb3510</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Créer identité</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>published</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:02</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>71d7723187c942507f7d20e5cebb3524</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Créer identité</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_71d7723187c942507f7d20e5cebb3524</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-04-09 13:14:48</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_action_type_definition>
+    <sys_variable_value action="delete_multiple" query="document_key=71d7723187c942507f7d20e5cebb3524"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>71d7723187c942507f7d20e5cebb3524</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:04</sys_created_on>
+        <sys_id>02d7723187c942507f7d20e5cebb355e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:37:48</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FD0ed7723178c9425029281cfa28701940":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FD0ed7723178c9425029281cfa28701940.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"18afa252-bbea-40ce-a837-87c9f2566e32\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD0ed7723178c9425029281cfa28701940\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">82d7723187c942507f7d20e5cebb3550</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>71d7723187c942507f7d20e5cebb3524</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:04</sys_created_on>
+        <sys_id>4ed7723187c942507f7d20e5cebb355d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:04</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">82d7723187c942507f7d20e5cebb3555</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524^id=71d7723187c942507f7d20e5cebb3524"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=71d7723187c942507f7d20e5cebb3524^sys_idNOT IN45ea060e874982507f7d20e5cebb3589,46d7723187c942507f7d20e5cebb3530"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</action>
+        <cid>c3e35f27-9d3d-48e8-9efd-5a3875cbde3f</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Parse payload</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_class_name>sys_hub_step_instance</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:08</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>45ea060e874982507f7d20e5cebb3589</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:09:54</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=45ea060e874982507f7d20e5cebb3589"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>45ea060e874982507f7d20e5cebb3589</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_id>0dea060e874982507f7d20e5cebb35a5</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:09:54</sys_updated_on>
+        <value>( function execute( inputs, outputs ) {&#13;
+    var payload = {};&#13;
+&#13;
+    payload.username = inputs.username.toString();&#13;
+    payload.email = inputs.email.toString();&#13;
+&#13;
+    inputs.properties.forEach( function( property ) {&#13;
+        if ( property.propriete.toString() !== "" )&#13;
+            payload[ property.propriete.toString() ] = property.valeur.toString();&#13;
+        }, this );&#13;
+&#13;
+    outputs.payload = JSON.stringify( payload );&#13;
+&#13;
+} )( inputs, outputs );&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>45ea060e874982507f7d20e5cebb3589</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_id>c1ea060e874982507f7d20e5cebb35a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=45ea060e874982507f7d20e5cebb3589"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email</field>
+        <id>45ea060e874982507f7d20e5cebb3589</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_id>99ea060e874982507f7d20e5cebb35a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_45ea060e874982507f7d20e5cebb3589</table>
+        <value>{{action.courriel}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>properties</field>
+        <id>45ea060e874982507f7d20e5cebb3589</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_id>c5ea060e874982507f7d20e5cebb35a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_45ea060e874982507f7d20e5cebb3589</table>
+        <value>{{action.proprietes}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>username</field>
+        <id>45ea060e874982507f7d20e5cebb3589</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_id>5dea060e874982507f7d20e5cebb35a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_45ea060e874982507f7d20e5cebb3589</table>
+        <value>{{action.user_name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_45ea060e874982507f7d20e5cebb3589^id=45ea060e874982507f7d20e5cebb3589"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=45ea060e874982507f7d20e5cebb3589"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=45ea060e874982507f7d20e5cebb3589^sys_idNOT INc1ea060e874982507f7d20e5cebb3599,c5ea060e874982507f7d20e5cebb3591,cdea060e874982507f7d20e5cebb3596"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>properties</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Parse payload">45ea060e874982507f7d20e5cebb3589</model>
+        <model_id>45ea060e874982507f7d20e5cebb3589</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_45ea060e874982507f7d20e5cebb3589</name>
+        <next_element/>
+        <order>200</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:08</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c1ea060e874982507f7d20e5cebb3599</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>username</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Parse payload">45ea060e874982507f7d20e5cebb3589</model>
+        <model_id>45ea060e874982507f7d20e5cebb3589</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_45ea060e874982507f7d20e5cebb3589</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:08</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c5ea060e874982507f7d20e5cebb3591</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>email</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Parse payload">45ea060e874982507f7d20e5cebb3589</model>
+        <model_id>45ea060e874982507f7d20e5cebb3589</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_45ea060e874982507f7d20e5cebb3589</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:08</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>cdea060e874982507f7d20e5cebb3596</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=45ea060e874982507f7d20e5cebb3589^sys_idNOT IN41ea060e874982507f7d20e5cebb359c"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=json,uiTypeLabel=JSON,uiUniqueId=69a7f38a-7342-4ece-ad4a-fe5e88bbf81c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>payload</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="JSON">json</internal_type>
+        <label>Payload</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Parse payload">45ea060e874982507f7d20e5cebb3589</model>
+        <model_id>45ea060e874982507f7d20e5cebb3589</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_45ea060e874982507f7d20e5cebb3589</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>41ea060e874982507f7d20e5cebb359c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=45ea060e874982507f7d20e5cebb3589"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_step_ext_output_45ea060e874982507f7d20e5cebb3589^sys_idNOT IN89ea060e874982507f7d20e5cebb359f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>payload</element>
+        <help/>
+        <hint/>
+        <label>Payload</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_45ea060e874982507f7d20e5cebb3589</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>89ea060e874982507f7d20e5cebb359f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Payload</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_45ea060e874982507f7d20e5cebb3589_payload_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</action>
+        <cid>435c7998-065c-4e13-b8fd-d2e1349e57af</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_class_name>sys_hub_step_instance</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>46d7723187c942507f7d20e5cebb3530</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=46d7723187c942507f7d20e5cebb3530"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>46d7723187c942507f7d20e5cebb3530</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:03</sys_created_on>
+        <sys_id>42d7723187c942507f7d20e5cebb353d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:03</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>46d7723187c942507f7d20e5cebb3530</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:03</sys_created_on>
+        <sys_id>4ad7723187c942507f7d20e5cebb353d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <value>( function execute( inputs, outputs ) {&#13;
+    var pf = new ProntoForms();&#13;
+    var result = pf.postUsers( JSON.parse( inputs.payload.toString() ) );&#13;
+&#13;
+    if ( typeof result.messsage !== "undefined" ) {&#13;
+        throw result.messsage&#13;
+&#13;
+    } else if ( typeof result.httpStatus !== "undefined" ) {&#13;
+        var status = new ProntoFormsAPIStatusHandler( result.httpStatus );&#13;
+&#13;
+        if ( status.isError )&#13;
+            throw status.message;&#13;
+            &#13;
+    } else {&#13;
+        throw "Unknow state result";&#13;
+    }&#13;
+} )( inputs, outputs );&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=46d7723187c942507f7d20e5cebb3530"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>payload</field>
+        <id>46d7723187c942507f7d20e5cebb3530</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_id>55ea060e874982507f7d20e5cebb35bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_46d7723187c942507f7d20e5cebb3530</table>
+        <value>{{step[c3e35f27-9d3d-48e8-9efd-5a3875cbde3f].payload}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>user_id</field>
+        <id>46d7723187c942507f7d20e5cebb3530</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:03</sys_created_on>
+        <sys_id>06d7723187c942507f7d20e5cebb353e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:03</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_46d7723187c942507f7d20e5cebb3530</table>
+        <value>{{action.user_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=46d7723187c942507f7d20e5cebb3530"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=46d7723187c942507f7d20e5cebb3530^sys_idNOT IN95ea060e874982507f7d20e5cebb35ad"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=json,uiTypeLabel=JSON</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>payload</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="JSON">json</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Script step">46d7723187c942507f7d20e5cebb3530</model>
+        <model_id>46d7723187c942507f7d20e5cebb3530</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_46d7723187c942507f7d20e5cebb3530</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:45:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>95ea060e874982507f7d20e5cebb35ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:45:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=46d7723187c942507f7d20e5cebb3530"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=46d7723187c942507f7d20e5cebb3530"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_step_ext_output_46d7723187c942507f7d20e5cebb3530"/>
+    <sys_hub_action_input action="delete_multiple" query="model=71d7723187c942507f7d20e5cebb3524^sys_idNOT IN0e3b76b587c942507f7d20e5cebb3561,423b76b587c942507f7d20e5cebb355d,8a3b76b587c942507f7d20e5cebb3565"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=30aed8f2-9255-45b9-8b6c-e062457b90a2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>courriel</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Courriel</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</model>
+        <model_id>71d7723187c942507f7d20e5cebb3524</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0e3b76b587c942507f7d20e5cebb3561</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0e3b76b587c942507f7d20e5cebb3561"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=38ddf900-aa0d-4a87-b6e8-c0ea9d9cb8b9</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>user_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>User Name</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</model>
+        <model_id>71d7723187c942507f7d20e5cebb3524</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>423b76b587c942507f7d20e5cebb355d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=423b76b587c942507f7d20e5cebb355d"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDf93b76b5b7c94250049601b0fc6ec958</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>7d3242ef87348250124b7777dabb35dc</scope_name>
+        <serialized_content>{"FlowDesigner:FDf93b76b5b7c94250049601b0fc6ec958":{"$COCollectionField":[{"propriete":{"valeur":"String","valeur.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Valeur\",\"mandatory\":\"true\",\"order\":\"2\",\"max_length\":\"0\"}"},"propriete":"String","propriete.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Choice\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"choice\",\"default_value\":\"\",\"label\":\"Propriété\",\"mandatory\":\"true\",\"order\":\"1\",\"max_length\":\"32\"}","SimpleChoiceFacet":"{\"complex_choice_map_key$\":{},\"choice_map_key$\":{\"Role\":\"{\\\"label\\\":\\\"Role\\\",\\\"value\\\":\\\"role\\\",\\\"order\\\":1}\",\"First name\":\"{\\\"label\\\":\\\"First name\\\",\\\"value\\\":\\\"firstName\\\",\\\"order\\\":2}\",\"Last Name\":\"{\\\"label\\\":\\\"Last Name\\\",\\\"value\\\":\\\"lastName\\\",\\\"order\\\":3}\"}}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Propriétés\",\"mandatory\":\"false\",\"child_name\":\"propriete\",\"uiUniqueId\":\"89c53ff9-152c-481a-ae2d-8b8776aa2807\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDf93b76b5b7c94250049601b0fc6ec958\",\"child_label\":\"Propriété\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"3\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"e334464a-1a39-4f3b-8139-654f8e03fa1e\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDf93b76b5b7c94250049601b0fc6ec958.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Propriétés\",\"mandatory\":\"false\",\"child_name\":\"propriete\",\"uiUniqueId\":\"89c53ff9-152c-481a-ae2d-8b8776aa2807\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDf93b76b5b7c94250049601b0fc6ec958\",\"child_label\":\"Propriété\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"3\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"e334464a-1a39-4f3b-8139-654f8e03fa1e\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>bd3b76b587c942507f7d20e5cebb3558</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>FDf93b76b5b7c94250049601b0fc6ec958</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_complex_object_bd3b76b587c942507f7d20e5cebb3558</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:01</sys_updated_on>
+        <type>complex_object_collection</type>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_complex_object>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=Propriété,child_name=propriete,child_type=object,child_type_label=Object,child_uiUniqueId=e334464a-1a39-4f3b-8139-654f8e03fa1e,co_type_name=FDf93b76b5b7c94250049601b0fc6ec958,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.object,uiTypeLabel=Array.Object,uiUniqueId=89c53ff9-152c-481a-ae2d-8b8776aa2807</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>proprietes</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Propriétés</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</model>
+        <model_id>71d7723187c942507f7d20e5cebb3524</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>8a3b76b587c942507f7d20e5cebb3565</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8a3b76b587c942507f7d20e5cebb3565"/>
+    <sys_hub_action_output action="delete_multiple" query="model=71d7723187c942507f7d20e5cebb3524^sys_idNOT IN82d7723187c942507f7d20e5cebb3550,82d7723187c942507f7d20e5cebb3555"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD0ed7723178c9425029281cfa28701940</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>7d3242ef87348250124b7777dabb35dc</scope_name>
+        <serialized_content>{"FlowDesigner:FD0ed7723178c9425029281cfa28701940":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FD0ed7723178c9425029281cfa28701940.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"18afa252-bbea-40ce-a837-87c9f2566e32\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD0ed7723178c9425029281cfa28701940\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>ced7723187c942507f7d20e5cebb3540</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>FD0ed7723178c9425029281cfa28701940</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_complex_object_ced7723187c942507f7d20e5cebb3540</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:37:48</sys_updated_on>
+        <type>complex_object_schema</type>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_complex_object>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FD0ed7723178c9425029281cfa28701940,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=18afa252-bbea-40ce-a837-87c9f2566e32</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</model>
+        <model_id>71d7723187c942507f7d20e5cebb3524</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>82d7723187c942507f7d20e5cebb3550</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=82d7723187c942507f7d20e5cebb3550"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=82d7723187c942507f7d20e5cebb3550"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=432f925a-ed76-4c8b-a015-40cee68a0b8f,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</model>
+        <model_id>71d7723187c942507f7d20e5cebb3524</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>82d7723187c942507f7d20e5cebb3555</sys_id>
+        <sys_mod_count>33</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:10:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=82d7723187c942507f7d20e5cebb3555"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=82d7723187c942507f7d20e5cebb3555"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=71d7723187c942507f7d20e5cebb3524"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=71d7723187c942507f7d20e5cebb3524^sys_idNOT IN02d7723187c942507f7d20e5cebb3560"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</action_type_id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:04</sys_created_on>
+        <sys_id>02d7723187c942507f7d20e5cebb3560</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:04</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=02d7723187c942507f7d20e5cebb3560"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524^sys_idNOT IN4e3b76b587c942507f7d20e5cebb3560,ca3b76b587c942507f7d20e5cebb3564,ce3b76b587c942507f7d20e5cebb3568"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>user_name</element>
+        <help/>
+        <hint/>
+        <label>User Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4e3b76b587c942507f7d20e5cebb3560</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User Name</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524_user_name_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:37:48</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>courriel</element>
+        <help/>
+        <hint/>
+        <label>Courriel</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ca3b76b587c942507f7d20e5cebb3564</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Courriel</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524_courriel_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:37:48</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>proprietes</element>
+        <help/>
+        <hint/>
+        <label>Propriétés</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:37:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ce3b76b587c942507f7d20e5cebb3568</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Propriétés</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524_proprietes_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:37:48</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_71d7723187c942507f7d20e5cebb3524"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524^sys_idNOT IN0ad7723187c942507f7d20e5cebb355a,c2d7723187c942507f7d20e5cebb3554"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0ad7723187c942507f7d20e5cebb355a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:04</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-20 21:23:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>c2d7723187c942507f7d20e5cebb3554</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Action Status</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524___action_status___en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-20 21:23:04</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_71d7723187c942507f7d20e5cebb3524"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=71d7723187c942507f7d20e5cebb3524^sys_idNOT IN0e5d0e8e874982507f7d20e5cebb35f0"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</action_id>
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"0e5d0e8e874982507f7d20e5cebb35f0","name":"plan","plan_signature":null}}</plan>
+        <snapshot>ca17186787014a507f7d20e5cebb35b4</snapshot>
+        <sys_class_name>sys_hub_action_plan</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:51</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>0e5d0e8e874982507f7d20e5cebb35f0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:10:08</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category display_value="Identité">c03cc26387b48250124b7777dabb355e</category>
+        <copied_from>0b64f2b9878942507f7d20e5cebb351a</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>crer_identit</internal_name>
+        <label_cache>[{"name":"{{action.user_id}}","label":"action➛User ID","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.variable}}","label":"action➛variable","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.variable1}}","label":"action➛variable1","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.user_name}}","label":"action➛User Name","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.email}}","label":"action➛Email","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action._}}","label":"action➛","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.courriel}}","label":"action➛Courriel","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.propri_t_s}}","label":"action➛Propriétés","type":"action","ref":"","reference_display":"","base_type":"array.object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.Propri_t_}}","label":"action➛Propriétés➛Propriété","type":"action","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes}}","label":"action➛Propriétés","type":"action","ref":"","reference_display":"","base_type":"array.object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.Propriete}}","label":"action➛Propriétés➛Propriété","type":"action","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.Propri_t_}}","label":"action➛Propriétés➛Propriété➛Propriété","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.Propriete}}","label":"action➛Propriétés➛Propriété➛Propriété","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.Valeur}}","label":"action➛Propriétés➛Propriété➛Valeur","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.valeur}}","label":"action➛Propriétés➛Propriété➛Valeur","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.proprietes.propriete.propriete}}","label":"action➛Propriétés➛Propriété➛Propriété","type":"action","ref":"","reference_display":"","base_type":"choice","parent_table_name":"","column_name":"","choices":[{"label":"Role","value":"role","order":1.0},{"label":"First name","value":"firstName","order":2.0},{"label":"Last Name","value":"lastName","order":3.0}],"attributes":{}},{"name":"{{action.proprietes.propriete}}","label":"action➛Propriétés➛Propriété","type":"action","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[c3e35f27-9d3d-48e8-9efd-5a3875cbde3f].payload}}","label":"step➛Parse payload➛Payload","type":"step","ref":"","reference_display":"","base_type":"json","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}}]</label_cache>
+        <master>true</master>
+        <name>Créer identité</name>
+        <natlang/>
+        <outputs/>
+        <parent_action display_value="Créer identité">71d7723187c942507f7d20e5cebb3524</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>595d0e8e874982507f7d20e5cebb3510</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:48</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_action_type_snapshot>
+    <sys_variable_value action="delete_multiple" query="document_key=595d0e8e874982507f7d20e5cebb3510"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>595d0e8e874982507f7d20e5cebb3510</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>a95d0e8e874982507f7d20e5cebb357a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"action_error_output\":\"true\",\"label\":\"Code\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":null,\"action_error_output\":\"true\",\"label\":\"Message\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"read_only\":\"true\",\"hint\":null,\"uiType\":\"object\",\"default_value\":\"\",\"label\":\"Action Status\",\"read_only_complex_object\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"8e3eb395-c990-4a7d-b8da-081a1acab7eb\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">215d0e8e874982507f7d20e5cebb356e</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>595d0e8e874982507f7d20e5cebb3510</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>e55d0e8e874982507f7d20e5cebb357a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">ed5d0e8e874982507f7d20e5cebb3572</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510^id=595d0e8e874982507f7d20e5cebb3510"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=595d0e8e874982507f7d20e5cebb3510^sys_idNOT IN115d0e8e874982507f7d20e5cebb3537,6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</action>
+        <cid>c3e35f27-9d3d-48e8-9efd-5a3875cbde3f</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Parse payload</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_class_name>sys_hub_step_instance</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>115d0e8e874982507f7d20e5cebb3537</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:10:06</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=115d0e8e874982507f7d20e5cebb3537"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>115d0e8e874982507f7d20e5cebb3537</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>a15d0e8e874982507f7d20e5cebb355b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>115d0e8e874982507f7d20e5cebb3537</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>a95d0e8e874982507f7d20e5cebb355b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:10:06</sys_updated_on>
+        <value>( function execute( inputs, outputs ) {&#13;
+    var payload = {};&#13;
+&#13;
+    payload.username = inputs.username.toString();&#13;
+    payload.email = inputs.email.toString();&#13;
+&#13;
+    inputs.properties.forEach( function( property ) {&#13;
+        if ( property.propriete.toString() !== "" )&#13;
+            payload[ property.propriete.toString() ] = property.valeur.toString();&#13;
+        }, this );&#13;
+&#13;
+    outputs.payload = JSON.stringify( payload );&#13;
+&#13;
+} )( inputs, outputs );&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=115d0e8e874982507f7d20e5cebb3537"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>email</field>
+        <id>115d0e8e874982507f7d20e5cebb3537</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>a55d0e8e874982507f7d20e5cebb355c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_115d0e8e874982507f7d20e5cebb3537</table>
+        <value>{{action.courriel}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>properties</field>
+        <id>115d0e8e874982507f7d20e5cebb3537</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>695d0e8e874982507f7d20e5cebb355c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_115d0e8e874982507f7d20e5cebb3537</table>
+        <value>{{action.proprietes}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>username</field>
+        <id>115d0e8e874982507f7d20e5cebb3537</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>2d5d0e8e874982507f7d20e5cebb355c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_115d0e8e874982507f7d20e5cebb3537</table>
+        <value>{{action.user_name}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_115d0e8e874982507f7d20e5cebb3537^id=115d0e8e874982507f7d20e5cebb3537"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=115d0e8e874982507f7d20e5cebb3537"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=115d0e8e874982507f7d20e5cebb3537^sys_idNOT IN515d0e8e874982507f7d20e5cebb353f,955d0e8e874982507f7d20e5cebb3542,d95d0e8e874982507f7d20e5cebb353a"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>email</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>email</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Parse payload">115d0e8e874982507f7d20e5cebb3537</model>
+        <model_id>115d0e8e874982507f7d20e5cebb3537</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_115d0e8e874982507f7d20e5cebb3537</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>515d0e8e874982507f7d20e5cebb353f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>properties</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>properties</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Parse payload">115d0e8e874982507f7d20e5cebb3537</model>
+        <model_id>115d0e8e874982507f7d20e5cebb3537</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_115d0e8e874982507f7d20e5cebb3537</name>
+        <next_element/>
+        <order>200</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>955d0e8e874982507f7d20e5cebb3542</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>username</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>username</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Parse payload">115d0e8e874982507f7d20e5cebb3537</model>
+        <model_id>115d0e8e874982507f7d20e5cebb3537</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_115d0e8e874982507f7d20e5cebb3537</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d95d0e8e874982507f7d20e5cebb353a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=115d0e8e874982507f7d20e5cebb3537^sys_idNOT INd15d0e8e874982507f7d20e5cebb3546"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=json,uiTypeLabel=JSON,uiUniqueId=69a7f38a-7342-4ece-ad4a-fe5e88bbf81c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>payload</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="JSON">json</internal_type>
+        <label>Payload</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Parse payload">115d0e8e874982507f7d20e5cebb3537</model>
+        <model_id>115d0e8e874982507f7d20e5cebb3537</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_115d0e8e874982507f7d20e5cebb3537</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>d15d0e8e874982507f7d20e5cebb3546</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=115d0e8e874982507f7d20e5cebb3537"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_step_ext_output_115d0e8e874982507f7d20e5cebb3537^sys_idNOT INa95d0e8e874982507f7d20e5cebb3549"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>payload</element>
+        <help/>
+        <hint/>
+        <label>Payload</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_115d0e8e874982507f7d20e5cebb3537</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a95d0e8e874982507f7d20e5cebb3549</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Payload</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_115d0e8e874982507f7d20e5cebb3537_payload_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</action>
+        <cid>435c7998-065c-4e13-b8fd-d2e1349e57af</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_class_name>sys_hub_step_instance</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6d5d0e8e874982507f7d20e5cebb355f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>6d5d0e8e874982507f7d20e5cebb355f</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>6d5d0e8e874982507f7d20e5cebb356a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <value>( function execute( inputs, outputs ) {&#13;
+    var pf = new ProntoForms();&#13;
+    var result = pf.postUsers( JSON.parse( inputs.payload.toString() ) );&#13;
+&#13;
+    if ( typeof result.messsage !== "undefined" ) {&#13;
+        throw result.messsage&#13;
+&#13;
+    } else if ( typeof result.httpStatus !== "undefined" ) {&#13;
+        var status = new ProntoFormsAPIStatusHandler( result.httpStatus );&#13;
+&#13;
+        if ( status.isError )&#13;
+            throw status.message;&#13;
+            &#13;
+    } else {&#13;
+        throw "Unknow state result";&#13;
+    }&#13;
+} )( inputs, outputs );&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>6d5d0e8e874982507f7d20e5cebb355f</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>a95d0e8e874982507f7d20e5cebb356a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>payload</field>
+        <id>6d5d0e8e874982507f7d20e5cebb355f</id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>a55d0e8e874982507f7d20e5cebb356b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_6d5d0e8e874982507f7d20e5cebb355f</table>
+        <value>{{step[c3e35f27-9d3d-48e8-9efd-5a3875cbde3f].payload}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=6d5d0e8e874982507f7d20e5cebb355f^sys_idNOT INe15d0e8e874982507f7d20e5cebb3563"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=json,uiTypeLabel=JSON</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>payload</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="JSON">json</internal_type>
+        <label>payload</label>
+        <mandatory>true</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Script step">6d5d0e8e874982507f7d20e5cebb355f</model>
+        <model_id>6d5d0e8e874982507f7d20e5cebb355f</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_6d5d0e8e874982507f7d20e5cebb355f</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>e15d0e8e874982507f7d20e5cebb3563</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_step_ext_output_6d5d0e8e874982507f7d20e5cebb355f"/>
+    <sys_hub_action_input action="delete_multiple" query="model=595d0e8e874982507f7d20e5cebb3510^sys_idNOT IN515d0e8e874982507f7d20e5cebb352d,555d0e8e874982507f7d20e5cebb3529,5d5d0e8e874982507f7d20e5cebb3530"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=30aed8f2-9255-45b9-8b6c-e062457b90a2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>courriel</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Courriel</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</model>
+        <model_id>595d0e8e874982507f7d20e5cebb3510</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>515d0e8e874982507f7d20e5cebb352d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=515d0e8e874982507f7d20e5cebb352d"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=38ddf900-aa0d-4a87-b6e8-c0ea9d9cb8b9</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>user_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>User Name</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</model>
+        <model_id>595d0e8e874982507f7d20e5cebb3510</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>555d0e8e874982507f7d20e5cebb3529</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=555d0e8e874982507f7d20e5cebb3529"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD995d0e8e88498250a2a594b9eb163d14</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>7d3242ef87348250124b7777dabb35dc</scope_name>
+        <serialized_content>{"FlowDesigner:FD995d0e8e88498250a2a594b9eb163d14":{"$COCollectionField":[{"propriete":{"valeur":"String","valeur.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Valeur\",\"mandatory\":\"true\",\"order\":\"2\",\"max_length\":\"0\"}"},"propriete":"String","propriete.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Choice\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"choice\",\"default_value\":\"\",\"label\":\"Propriété\",\"mandatory\":\"true\",\"order\":\"1\",\"max_length\":\"32\"}","SimpleChoiceFacet":"{\"complex_choice_map_key$\":{},\"choice_map_key$\":{\"Role\":\"{\\\"label\\\":\\\"Role\\\",\\\"value\\\":\\\"role\\\",\\\"order\\\":1}\",\"First name\":\"{\\\"label\\\":\\\"First name\\\",\\\"value\\\":\\\"firstName\\\",\\\"order\\\":2}\",\"Last Name\":\"{\\\"label\\\":\\\"Last Name\\\",\\\"value\\\":\\\"lastName\\\",\\\"order\\\":3}\"}}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Propriétés\",\"mandatory\":\"false\",\"child_name\":\"propriete\",\"uiUniqueId\":\"89c53ff9-152c-481a-ae2d-8b8776aa2807\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD995d0e8e88498250a2a594b9eb163d14\",\"child_label\":\"Propriété\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"3\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"e334464a-1a39-4f3b-8139-654f8e03fa1e\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD995d0e8e88498250a2a594b9eb163d14.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Propriétés\",\"mandatory\":\"false\",\"child_name\":\"propriete\",\"uiUniqueId\":\"89c53ff9-152c-481a-ae2d-8b8776aa2807\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD995d0e8e88498250a2a594b9eb163d14\",\"child_label\":\"Propriété\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"3\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"e334464a-1a39-4f3b-8139-654f8e03fa1e\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>5d5d0e8e874982507f7d20e5cebb3514</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>FD995d0e8e88498250a2a594b9eb163d14</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_complex_object_5d5d0e8e874982507f7d20e5cebb3514</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:11</sys_updated_on>
+        <type>complex_object_collection</type>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+    </sys_complex_object>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=Propriété,child_name=propriete,child_type=object,child_type_label=Object,child_uiUniqueId=e334464a-1a39-4f3b-8139-654f8e03fa1e,co_type_name=FD995d0e8e88498250a2a594b9eb163d14,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=array.object,uiTypeLabel=Array.Object,uiUniqueId=89c53ff9-152c-481a-ae2d-8b8776aa2807</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>proprietes</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Propriétés</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</model>
+        <model_id>595d0e8e874982507f7d20e5cebb3510</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>5d5d0e8e874982507f7d20e5cebb3530</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 19:46:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5d5d0e8e874982507f7d20e5cebb3530"/>
+    <sys_hub_action_output action="delete_multiple" query="model=595d0e8e874982507f7d20e5cebb3510^sys_idNOT IN215d0e8e874982507f7d20e5cebb356e,ed5d0e8e874982507f7d20e5cebb3572"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=18afa252-bbea-40ce-a837-87c9f2566e32</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</model>
+        <model_id>595d0e8e874982507f7d20e5cebb3510</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>215d0e8e874982507f7d20e5cebb356e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=215d0e8e874982507f7d20e5cebb356e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=215d0e8e874982507f7d20e5cebb356e"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=432f925a-ed76-4c8b-a015-40cee68a0b8f,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</model>
+        <model_id>595d0e8e874982507f7d20e5cebb3510</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ed5d0e8e874982507f7d20e5cebb3572</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-25 20:10:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ed5d0e8e874982507f7d20e5cebb3572"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ed5d0e8e874982507f7d20e5cebb3572"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=595d0e8e874982507f7d20e5cebb3510"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=595d0e8e874982507f7d20e5cebb3510^sys_idNOT IN295d0e8e874982507f7d20e5cebb357c"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Créer identité">595d0e8e874982507f7d20e5cebb3510</action_type_id>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_id>295d0e8e874982507f7d20e5cebb357c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=295d0e8e874982507f7d20e5cebb357c"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510^sys_idNOT IN115d0e8e874982507f7d20e5cebb3534,915d0e8e874982507f7d20e5cebb352c,9d5d0e8e874982507f7d20e5cebb352f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>proprietes</element>
+        <help/>
+        <hint/>
+        <label>Propriétés</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>115d0e8e874982507f7d20e5cebb3534</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Propriétés</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510_proprietes_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:48</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>user_name</element>
+        <help/>
+        <hint/>
+        <label>User Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>915d0e8e874982507f7d20e5cebb352c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User Name</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510_user_name_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:48</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>courriel</element>
+        <help/>
+        <hint/>
+        <label>Courriel</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:48</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9d5d0e8e874982507f7d20e5cebb352f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Courriel</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510_courriel_en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:48</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_595d0e8e874982507f7d20e5cebb3510"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510^sys_idNOT IN215d0e8e874982507f7d20e5cebb3572,a95d0e8e874982507f7d20e5cebb3577"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>215d0e8e874982507f7d20e5cebb3572</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Action Status</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510___action_status___en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>c_01206adm</sys_created_by>
+        <sys_created_on>2024-03-21 12:55:49</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a95d0e8e874982507f7d20e5cebb3577</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="ProntoForms - Énergir" source="x_gamlp_prontoform">7d3242ef87348250124b7777dabb35dc</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="ProntoForms - Énergir">7d3242ef87348250124b7777dabb35dc</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>c_01206adm</sys_updated_by>
+        <sys_updated_on>2024-03-21 12:55:49</sys_updated_on>
+        <u_fx_inactive>false</u_fx_inactive>
+        <u_source/>
+        <u_target/>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_595d0e8e874982507f7d20e5cebb3510"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>71d7723187c942507f7d20e5cebb3524</sys_id>
+        <latest_snapshot>595d0e8e874982507f7d20e5cebb3510</latest_snapshot>
+        <compiler_build>glide-vancouver-07-06-2023__patch4-hotfix1b-01-25-2024_02-06-2024_1013.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>
